@@ -1,0 +1,10 @@
+.env
+.git
+.gitignore
+README.md
+*.pyc
+__pycache__
+.pytest_cache
+.coverage
+test.jpeg
+generated_image.png
